@@ -28,8 +28,8 @@ You supply about a dozen common parts, a 0.96″ I2C OLED, a wired USB keyboard 
 
 | Document | What it covers |
 |---|---|
-| [Quick-Start & Command Sheet (Markdown)](docs/Quick-Start_v2.md) | Building the board, first power-up, setting your call, keyboard keys, command menu, memories, firmware update and factory reset |
-| [Quick-Start & Command Sheet (PDF)](docs/Quick-Start_v2.pdf) | The same guide, ready to print |
+| [Quick-Start & Command Sheet (Markdown)](docs/Quick-Start_v3.md) | Building the board, first power-up, setting your call, keyboard keys, command menu, memories, firmware update and factory reset |
+| [Quick-Start & Command Sheet (PDF)](docs/Quick-Start_v3.pdf) | The same guide, ready to print |
 | [Parts list, PCB v7 (CSV)](docs/BOM_PCB_v7.csv) | Every part, with notes and which parts come in the kit |
 
 ## Firmware

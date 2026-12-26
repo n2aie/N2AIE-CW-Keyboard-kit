@@ -1,6 +1,6 @@
 # N2AIE CW Keyboard Keyer — Quick-Start & Command Sheet
 
-v2 · Dec 3, 2026 · for firmware v9 and PCB v7
+v3 · Dec 26, 2026 · for firmware v9 and PCB v7
 
 ## What's in the kit
 
@@ -109,4 +109,4 @@ Memories, your call and all settings are kept in flash through power-off.
 
 ## Help
 
-Questions or problems: open an issue on this GitHub repo, or contact N2AIE through the listing you bought from. 73 and enjoy the keyer.
+Questions or problems: open an issue at github.com/n2aie/N2AIE-CW-Keyboard-kit, or contact N2AIE through the listing you bought from. The latest guide and parts list are there too. 73 and enjoy the keyer.
