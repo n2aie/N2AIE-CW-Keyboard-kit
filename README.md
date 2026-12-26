@@ -30,7 +30,7 @@ You supply about a dozen common parts, a 0.96″ I2C OLED, a wired USB keyboard 
 2. **Pay $27 by PayPal goods & services.** N2AIE replies with the PayPal details. Goods & services gives both of us purchase protection.
 3. **Your kit ships** by USPS Ground Advantage with tracking, to US addresses only.
 
-You can also buy the kit from N2AIE's **eBay** listing (pay through eBay checkout) or his **QRZ swapmeet** post.
+You can also buy the kit from N2AIE's **eBay** listing (pay through eBay checkout) or his [**QRZ swapmeet post**](https://forums.qrz.com/index.php?threads/1013364/).
 
 ## Documentation
 
