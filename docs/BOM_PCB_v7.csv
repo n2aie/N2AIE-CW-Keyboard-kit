@@ -1,0 +1,15 @@
+Ref,Qty,Part,Notes,Supplied in kit
+U1,1,Waveshare RP2040-Zero (programmed with keyer firmware v9),"USB-C toward the board's top edge; solder direct on pin strips, or on two 1x9 female strips (rows 15.24 mm apart)",Yes
+J2,1,"USB-A female, right angle (Molex 67643-3910)",Keyboard socket on the right edge,No
+J3 J4 J5,3,"PJ-324M 3.5 mm stereo jack, 5 pin, threaded","Paddle, speaker, key out; pin 1 sleeve, pin 2 ring, pin 5 tip; pins 3 and 4 not used",No
+J1,1,"1x4 female header, 2.54 mm","OLED plugs in here: G V C D = GND, 3V3, SCL, SDA",No
+OLED,1,0.96 in 128x64 I2C SSD1306 module,"Check pin order: must read GND, VCC, SCL, SDA",No
+SW1,1,6 x 6 mm tact switch (through-hole),Command button,No
+U2,1,"4N25 optocoupler, DIP-6 (socket optional)",Dot (pin 1) on the square pad,No
+Q1,1,"2N2222A, PN2222A or S9013, TO-92","Match E, B, C to the silkscreen",No
+R1,1,220 ohm (180-330 ohm OK),Mounted standing,No
+R2,1,1 kohm,Mounted standing,No
+R3,1,47 ohm,Mounted standing,No
+C1,1,"100 uF 16 V electrolytic, up to 6.3 mm dia, 2.0 mm pitch",+ lead in the square pad,No
+PCB,1,N2AIE CW Keyer PCB v7 (42.5 x 58 mm),Bare board,Yes
+HW,3,M3 screws and standoffs,Optional (for a case),No

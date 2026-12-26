@@ -1,0 +1,12 @@
+# Firmware source and build files are private (kit requirement R12): never commit them.
+*.ino
+*.cpp
+*.h
+*.elf
+*.bin
+build/
+cwkeyer_build_settings*
+# PCB design source and fabrication files stay private too.
+*.zip
+*.gbr
+source_v*/
